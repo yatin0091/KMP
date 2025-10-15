@@ -1,0 +1,20 @@
+CREATE TABLE WaitlistEntry (
+    id TEXT NOT NULL PRIMARY KEY,
+    locationId TEXT NOT NULL,
+    name TEXT NOT NULL,
+    phone TEXT NOT NULL,
+    partySize INTEGER NOT NULL,
+    status TEXT NOT NULL,
+    quotedMinutes INTEGER NOT NULL,
+    createdAt TEXT NOT NULL
+);
+
+CREATE TABLE Reservation (
+    id TEXT NOT NULL PRIMARY KEY,
+    locationId TEXT NOT NULL,
+    name TEXT NOT NULL,
+    phone TEXT NOT NULL,
+    partySize INTEGER NOT NULL,
+    startTime TEXT NOT NULL,
+    status TEXT NOT NULL
+);

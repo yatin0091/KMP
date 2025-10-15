@@ -1,0 +1,20 @@
+config:
+  validation: true
+
+processors:
+  active: true
+
+build:
+  maxIssues: 0
+
+style:
+  MagicNumber:
+    active: false
+  WildcardImport:
+    active: false
+  MaxLineLength:
+    active: false
+
+naming:
+  MatchingDeclarationName:
+    active: false
